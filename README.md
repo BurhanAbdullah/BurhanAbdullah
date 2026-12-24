@@ -15,22 +15,26 @@
 
 <img src="assets/about.svg" alt="I am a researcher working on four connected problems: keeping power grids stable, keeping them secure, making them smarter with machine learning, and teaching models to read biomedical images. I grew up in a village in Kashmir, and that shaped what I build. I want my work to reach people, so I care about systems that keep the lights on and tools that help scientists see more clearly. Every project here ships with code, data pointers and the steps to reproduce the numbers. If a result matters, you should be able to rerun it." width="100%">
 
-</div>
+<br>
+
+<img src="assets/focus.svg" alt="Research focus: grid stability, grid security, energy AI and bioimaging" width="100%">
+
+<br>
 
 ## Featured work
 
-| Project | What it does |
-| :-- | :-- |
-| [**PowerMCP**](https://github.com/Power-Agent/PowerMCP) | Open-source MCP servers that let language models drive PowerWorld, PSS/E and OpenDSS directly |
-| [**Aegis-Grid**](https://github.com/BurhanAbdullah/Aegis-Grid) | Agentic cryptographic framework for high-assurance power system communication with adaptive (n, k) thresholding and Shannon entropy mirroring |
-| [**Aegis-Consensus-Lab**](https://github.com/BurhanAbdullah/Aegis-Consensus-Lab) | Adaptive-trust PBFT with dynamic trust scores, weighted quorums and adversarial simulation for cyber-physical systems |
-| [**XMON-Grid**](https://github.com/BurhanAbdullah/XMON-Grid) | Smart-grid security testbed that detects false-data injection and topology manipulation with sequential innovation monitoring, validated on MATPOWER |
-| [**BioNuclei-OpenLab**](https://github.com/BurhanAbdullah/BioNuclei-OpenLab) | Reproducible study of nuclear instance segmentation in fluorescence images, testing transfer from BBBC039 to S-BIAD634 and S-BSST265 |
-| [**Syswatch**](https://github.com/BurhanAbdullah/Syswatch) | Local-first endpoint security platform that turns host behavior into causal attack intelligence |
+<a href="https://github.com/Power-Agent/PowerMCP"><img src="assets/card-powermcp.svg" alt="PowerMCP. Open-source MCP servers that let language models drive PowerWorld, PSS/E and OpenDSS directly." width="49%"></a>
+<a href="https://github.com/BurhanAbdullah/Aegis-Grid"><img src="assets/card-aegis-grid.svg" alt="Aegis-Grid. Agentic cryptographic framework for high-assurance power system communication." width="49%"></a>
+<a href="https://github.com/BurhanAbdullah/Aegis-Consensus-Lab"><img src="assets/card-aegis-consensus-lab.svg" alt="Aegis-Consensus-Lab. Adaptive-trust PBFT for cyber-physical systems." width="49%"></a>
+<a href="https://github.com/BurhanAbdullah/XMON-Grid"><img src="assets/card-xmon-grid.svg" alt="XMON-Grid. Smart-grid security testbed for false-data injection and topology manipulation." width="49%"></a>
+<a href="https://github.com/BurhanAbdullah/BioNuclei-OpenLab"><img src="assets/card-bionuclei-openlab.svg" alt="BioNuclei-OpenLab. Reproducible nuclear instance segmentation in fluorescence images." width="49%"></a>
+<a href="https://github.com/BurhanAbdullah/Syswatch"><img src="assets/card-syswatch.svg" alt="Syswatch. Local-first endpoint security platform." width="49%"></a>
+
+<br>
 
 More on the [projects page](https://burhanabdullah.github.io/projects.html).
 
-<div align="center">
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=python,matlab,pytorch,tensorflow,latex,git,linux,vscode&theme=dark" alt="Python, MATLAB, PyTorch, TensorFlow, LaTeX, Git, Linux, VS Code">
 

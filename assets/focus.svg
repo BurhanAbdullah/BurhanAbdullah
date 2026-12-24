@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Research focus: grid stability, grid security, energy AI and bioimaging">
+<defs>
+<linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a51c30"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+<clipPath id="c0"><rect x="24" y="20" width="270" height="220" rx="16"/></clipPath>
+<clipPath id="c1"><rect x="318" y="20" width="270" height="220" rx="16"/></clipPath>
+<clipPath id="c2"><rect x="612" y="20" width="270" height="220" rx="16"/></clipPath>
+<clipPath id="c3"><rect x="906" y="20" width="270" height="220" rx="16"/></clipPath>
+</defs>
+<rect width="1200" height="260" fill="#04060b" rx="18"/>
+<g clip-path="url(#c0)">
+<rect x="24" y="20" width="270" height="220" fill="#0b1020"/>
+<rect x="24" y="20" width="270" height="3" fill="url(#top)"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.0s" repeatCount="indefinite"/></rect>
+<path d="M24,98 H294" stroke="#2a3550" stroke-width="1" stroke-dasharray="3 8"/>
+<path d="M-66,98 Q-43.5,68 -21,98 T24,98 T69,98 T114,98 T159,98 T204,98 T249,98 T294,98 T339,98 T384,98 T429,98" fill="none" stroke="#a51c30" stroke-width="2.5" opacity="0.95"><animateTransform attributeName="transform" type="translate" from="0 0" to="-90 0" dur="3.2s" repeatCount="indefinite"/></path>
+<path d="M-66,98 Q-43.5,120 -21,98 T24,98 T69,98 T114,98 T159,98 T204,98 T249,98 T294,98 T339,98 T384,98 T429,98" fill="none" stroke="#22d3ee" stroke-width="1.6" opacity="0.7"><animateTransform attributeName="transform" type="translate" from="0 0" to="-90 0" dur="2.4s" repeatCount="indefinite"/></path>
+</g>
+<rect x="24" y="20" width="270" height="220" rx="16" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="48" y="190" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#ffffff" letter-spacing="2">GRID STABILITY</text>
+<text x="48" y="214" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="12" fill="#6f84a3">Modeling, control, microgrids</text>
+<g clip-path="url(#c1)">
+<rect x="318" y="20" width="270" height="220" fill="#0b1020"/>
+<rect x="318" y="20" width="270" height="3" fill="url(#top)"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.4s" repeatCount="indefinite"/></rect>
+<circle cx="453.0" cy="98" r="30" fill="none" stroke="#22d3ee" stroke-width="1.5"><animate attributeName="r" values="30;66" dur="3s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="3s" begin="0s" repeatCount="indefinite"/></circle>
+<circle cx="453.0" cy="98" r="30" fill="none" stroke="#22d3ee" stroke-width="1.5"><animate attributeName="r" values="30;66" dur="3s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="453.0" cy="98" r="48" fill="none" stroke="#2a3550" stroke-width="1" stroke-dasharray="2 7"/>
+<rect x="436.0" y="95" width="34" height="28" rx="5" fill="#0b1020" stroke="#22d3ee" stroke-width="2.5"/>
+<path d="M443.0,95 V85 a10,10 0 0 1 20,0 V95" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="453.0" cy="109" r="3.5" fill="#a51c30"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#ffffff"><animateMotion dur="5s" repeatCount="indefinite" path="M405.0,98 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></circle>
+<circle r="3" fill="#a51c30"><animateMotion dur="7s" repeatCount="indefinite" path="M501.0,98 a48,48 0 1,0 -96,0 a48,48 0 1,0 96,0"/></circle>
+</g>
+<rect x="318" y="20" width="270" height="220" rx="16" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="342" y="190" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#ffffff" letter-spacing="2">GRID SECURITY</text>
+<text x="342" y="214" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="12" fill="#6f84a3">Attack detection, trust, crypto</text>
+<g clip-path="url(#c2)">
+<rect x="612" y="20" width="270" height="220" fill="#0b1020"/>
+<rect x="612" y="20" width="270" height="3" fill="url(#top)"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.8s" repeatCount="indefinite"/></rect>
+<line x1="672.0" y1="66" x2="747.0" y2="50" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="66" x2="747.0" y2="82" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="66" x2="747.0" y2="114" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="66" x2="747.0" y2="146" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="98" x2="747.0" y2="50" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="98" x2="747.0" y2="82" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="98" x2="747.0" y2="114" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="98" x2="747.0" y2="146" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="130" x2="747.0" y2="50" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="130" x2="747.0" y2="82" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="130" x2="747.0" y2="114" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="672.0" y1="130" x2="747.0" y2="146" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="747.0" y1="50" x2="822.0" y2="74" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="747.0" y1="50" x2="822.0" y2="122" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="747.0" y1="82" x2="822.0" y2="74" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="747.0" y1="82" x2="822.0" y2="122" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="747.0" y1="114" x2="822.0" y2="74" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="747.0" y1="114" x2="822.0" y2="122" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="747.0" y1="146" x2="822.0" y2="74" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="747.0" y1="146" x2="822.0" y2="122" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1"/>
+<circle r="3.5" fill="#ffffff"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" path="M672.0,66 L747.0,82"/></circle>
+<circle r="3.5" fill="#a51c30"><animateMotion dur="2.9s" begin="0.4s" repeatCount="indefinite" path="M672.0,98 L747.0,114"/></circle>
+<circle r="3.5" fill="#ffffff"><animateMotion dur="3.4s" begin="0.8s" repeatCount="indefinite" path="M747.0,50 L822.0,74"/></circle>
+<circle r="3.5" fill="#a51c30"><animateMotion dur="3.9s" begin="1.2000000000000002s" repeatCount="indefinite" path="M747.0,114 L822.0,122"/></circle>
+<circle cx="672.0" cy="66" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="2.0s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="672.0" cy="98" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="2.5s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="672.0" cy="130" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="3.0s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="747.0" cy="50" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="3.5s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle>
+<circle cx="747.0" cy="82" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="2.0s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="747.0" cy="114" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="2.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="747.0" cy="146" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="3.0s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="822.0" cy="74" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="3.5s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="822.0" cy="122" r="6" fill="#0b1020" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="6;8;6" dur="2.0s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="612" y="20" width="270" height="220" rx="16" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="636" y="190" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#ffffff" letter-spacing="2">ENERGY AI</text>
+<text x="636" y="214" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="12" fill="#6f84a3">Forecasting and storage</text>
+<g clip-path="url(#c3)">
+<rect x="906" y="20" width="270" height="220" fill="#0b1020"/>
+<rect x="906" y="20" width="270" height="3" fill="url(#top)"><animate attributeName="opacity" values="0.35;1;0.35" dur="4.2s" repeatCount="indefinite"/></rect>
+<ellipse cx="979.0" cy="86" rx="28" ry="21" transform="rotate(-20 979.0 86)" fill="#22d3ee" fill-opacity="0.16"/>
+<ellipse cx="979.0" cy="86" rx="32" ry="25" transform="rotate(-20 979.0 86)" fill="none" stroke="#a51c30" stroke-width="1.8" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.6s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1043.0" cy="72" rx="23" ry="18" transform="rotate(15 1043.0 72)" fill="#22d3ee" fill-opacity="0.16"/>
+<ellipse cx="1043.0" cy="72" rx="27" ry="22" transform="rotate(15 1043.0 72)" fill="none" stroke="#a51c30" stroke-width="1.8" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.6s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1103.0" cy="104" rx="26" ry="20" transform="rotate(35 1103.0 104)" fill="#22d3ee" fill-opacity="0.16"/>
+<ellipse cx="1103.0" cy="104" rx="30" ry="24" transform="rotate(35 1103.0 104)" fill="none" stroke="#a51c30" stroke-width="1.8" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.6s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1023.0" cy="124" rx="22" ry="17" transform="rotate(-10 1023.0 124)" fill="#22d3ee" fill-opacity="0.16"/>
+<ellipse cx="1023.0" cy="124" rx="26" ry="21" transform="rotate(-10 1023.0 124)" fill="none" stroke="#a51c30" stroke-width="1.8" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.6s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1119.0" cy="62" rx="15" ry="12" transform="rotate(0 1119.0 62)" fill="#22d3ee" fill-opacity="0.16"/>
+<ellipse cx="1119.0" cy="62" rx="19" ry="16" transform="rotate(0 1119.0 62)" fill="none" stroke="#a51c30" stroke-width="1.8" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.6s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="949.0" cy="126" rx="15" ry="12" transform="rotate(25 949.0 126)" fill="#22d3ee" fill-opacity="0.16"/>
+<ellipse cx="949.0" cy="126" rx="19" ry="16" transform="rotate(25 949.0 126)" fill="none" stroke="#a51c30" stroke-width="1.8" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.6s" repeatCount="indefinite"/></ellipse>
+<rect x="906" y="20" width="60" height="220" fill="url(#sweep)"><animate attributeName="x" values="846;1176" dur="3.6s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="906" y="20" width="270" height="220" rx="16" fill="none" stroke="#1f2a44" stroke-width="1.5"/>
+<text x="930" y="190" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#ffffff" letter-spacing="2">BIOIMAGING</text>
+<text x="930" y="214" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace" font-size="12" fill="#6f84a3">Domain-robust segmentation</text>
+</svg>
