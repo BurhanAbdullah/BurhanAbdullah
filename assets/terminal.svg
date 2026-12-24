@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" width="880" height="270" role="img" aria-label="Animated terminal showing a research run: grid model loaded, false data caught, model converged, nuclei segmented, results pushed.">
+<defs><clipPath id="f"><rect width="880" height="270" rx="14"/></clipPath></defs>
+<g clip-path="url(#f)" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace"><rect width="880" height="270" fill="#7d1626"/><rect width="880" height="36" fill="#a51c30"/>
+<circle cx="24" cy="18" r="6" fill="#ffffff"/><circle cx="46" cy="18" r="6" fill="#ffd0d7"/><circle cx="68" cy="18" r="6" fill="#e08a98"/>
+<text x="440" y="23" text-anchor="middle" font-size="12" fill="#ffe3e7" letter-spacing="1">burhan@research ~ run_research.sh</text><g font-size="15">
+<text x="28" y="72" fill="#ffd0d7" opacity="0">$ ./run_research.sh<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.04;0.05;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="28" y="102" fill="#ffffff" opacity="0">&gt; loading grid model ............ <tspan fill="#c8f3fd" font-weight="700">ok</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.12;0.13;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="28" y="130" fill="#ffffff" opacity="0">&gt; injecting false data .......... <tspan fill="#ffe08a" font-weight="700">caught</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.22;0.23;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="28" y="158" fill="#ffffff" opacity="0">&gt; training the model ............ <tspan fill="#c8f3fd" font-weight="700">converged</tspan> (eventually)<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.33;0.34;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="28" y="186" fill="#ffffff" opacity="0">&gt; segmenting nuclei ............. <tspan fill="#c8f3fd" font-weight="700">ok</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.44;0.45;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="28" y="214" fill="#ffffff" opacity="0">&gt; committing results ............ <tspan fill="#c8f3fd" font-weight="700">pushed</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.55;0.56;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="28" y="246" fill="#ffd0d7" opacity="0">$ feed --snake <tspan fill="#ffffff">_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.68;0.69;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+</g></g><rect x="1" y="1" width="878" height="268" rx="13" fill="none" stroke="#a51c30" stroke-width="2"/></svg>

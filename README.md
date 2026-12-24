@@ -2,14 +2,14 @@
 
 <img src="assets/banner.svg" alt="Burhan Abdullah. Power systems, grid cybersecurity, energy AI and bioimaging." width="100%">
 
-<a href="https://burhanabdullah.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=780&height=40&lines=Securing+the+power+grid+with+math+and+code;Building+AI+for+renewable+energy+systems;Teaching+models+to+see+cells+in+any+lab;Publishing+code+so+every+result+is+reproducible" alt="Typing animation of research themes"></a>
+<a href="https://burhanabdullah.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A51C30&center=true&vCenter=true&width=780&height=40&lines=Securing+the+power+grid+with+math+and+code;Building+AI+for+renewable+energy+systems;Teaching+models+to+see+cells+in+any+lab;Publishing+code+so+every+result+is+reproducible" alt="Typing animation of research themes"></a>
 
 <br>
 
-[![Website](https://img.shields.io/badge/WEBSITE-111111?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=A51C30)](https://burhanabdullah.github.io/)
-[![Google Scholar](https://img.shields.io/badge/SCHOLAR-111111?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=A51C30)](https://scholar.google.com/citations?user=wIvwAasAAAAJ&hl=en)
-[![ORCID](https://img.shields.io/badge/ORCID-111111?style=for-the-badge&logo=orcid&logoColor=white&labelColor=A51C30)](https://orcid.org/0009-0008-8205-5721)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=A51C30)](https://www.linkedin.com/in/burhanabdullah/)
+[![Website](https://img.shields.io/badge/WEBSITE-A51C30?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=7D1626)](https://burhanabdullah.github.io/)
+[![Google Scholar](https://img.shields.io/badge/SCHOLAR-A51C30?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=7D1626)](https://scholar.google.com/citations?user=wIvwAasAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A51C30?style=for-the-badge&logo=orcid&logoColor=white&labelColor=7D1626)](https://orcid.org/0009-0008-8205-5721)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-A51C30?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=7D1626)](https://www.linkedin.com/in/burhanabdullah/)
 
 <br>
 
@@ -23,33 +23,39 @@
 
 ## Featured work
 
+<a href="https://github.com/BurhanAbdullah/Syswatch"><img src="assets/spotlight-syswatch.svg" alt="Syswatch. Local-first endpoint security that turns host behavior into causal attack context. Observe, correlate, understand, respond." width="100%"></a>
+
+<br>
+
 <a href="https://github.com/Power-Agent/PowerMCP"><img src="assets/card-powermcp.svg" alt="PowerMCP. Open-source MCP servers that let language models drive PowerWorld, PSS/E and OpenDSS directly." width="49%"></a>
 <a href="https://github.com/BurhanAbdullah/Aegis-Grid"><img src="assets/card-aegis-grid.svg" alt="Aegis-Grid. Agentic cryptographic framework for high-assurance power system communication." width="49%"></a>
 <a href="https://github.com/BurhanAbdullah/Aegis-Consensus-Lab"><img src="assets/card-aegis-consensus-lab.svg" alt="Aegis-Consensus-Lab. Adaptive-trust PBFT for cyber-physical systems." width="49%"></a>
 <a href="https://github.com/BurhanAbdullah/XMON-Grid"><img src="assets/card-xmon-grid.svg" alt="XMON-Grid. Smart-grid security testbed for false-data injection and topology manipulation." width="49%"></a>
 <a href="https://github.com/BurhanAbdullah/BioNuclei-OpenLab"><img src="assets/card-bionuclei-openlab.svg" alt="BioNuclei-OpenLab. Reproducible nuclear instance segmentation in fluorescence images." width="49%"></a>
-<a href="https://github.com/BurhanAbdullah/Syswatch"><img src="assets/card-syswatch.svg" alt="Syswatch. Local-first endpoint security platform." width="49%"></a>
+<a href="https://burhanabdullah.github.io/projects.html"><img src="assets/card-more.svg" alt="More projects on my website." width="49%"></a>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=python,matlab,pytorch,tensorflow,latex,git,linux,vscode&theme=light" alt="Python, MATLAB, PyTorch, TensorFlow, LaTeX, Git, Linux, VS Code">
+
+<br><br>
+
+## Feed the snake
+
+<img src="assets/terminal.svg" alt="Animated terminal showing a research run from grid model to pushed results" width="100%">
 
 <br>
 
-More on the [projects page](https://burhanabdullah.github.io/projects.html).
+<img alt="Contribution graph snake" src="https://raw.githubusercontent.com/BurhanAbdullah/BurhanAbdullah/output/github-snake.svg" width="100%">
 
-<br><br>
+<br>
 
-<img src="https://skillicons.dev/icons?i=python,matlab,pytorch,tensorflow,latex,git,linux,vscode&theme=dark" alt="Python, MATLAB, PyTorch, TensorFlow, LaTeX, Git, Linux, VS Code">
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BurhanAbdullah/BurhanAbdullah/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BurhanAbdullah/BurhanAbdullah/output/github-snake.svg">
-  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/BurhanAbdullah/BurhanAbdullah/output/github-snake-dark.svg">
-</picture>
+Every commit feeds the snake. Keep it hungry.
 
 <br>
 
 Open to postdoc and research scientist roles and to collaborations on grid security, energy AI and bioimaging.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A51C30,100:22D3EE&height=100&section=footer" alt="Footer wave" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7D1626,100:E08A98&height=100&section=footer" alt="Footer wave" width="100%">
 
 </div>
