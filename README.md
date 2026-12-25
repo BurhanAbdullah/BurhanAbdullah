@@ -4,10 +4,10 @@
 
 <br>
 
-[![Website](https://img.shields.io/badge/WEBSITE-4338CA?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=312E81)](https://burhanabdullah.github.io/)
-[![Google Scholar](https://img.shields.io/badge/SCHOLAR-4338CA?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=312E81)](https://scholar.google.com/citations?user=wIvwAasAAAAJ&hl=en)
-[![ORCID](https://img.shields.io/badge/ORCID-4338CA?style=for-the-badge&logo=orcid&logoColor=white&labelColor=312E81)](https://orcid.org/0009-0008-8205-5721)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-4338CA?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=312E81)](https://www.linkedin.com/in/burhanabdullah/)
+[![Website](https://img.shields.io/badge/WEBSITE-A31F34?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=8A8B8C)](https://burhanabdullah.github.io/)
+[![Google Scholar](https://img.shields.io/badge/SCHOLAR-A31F34?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=8A8B8C)](https://scholar.google.com/citations?user=wIvwAasAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A31F34?style=for-the-badge&logo=orcid&logoColor=white&labelColor=8A8B8C)](https://orcid.org/0009-0008-8205-5721)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-A31F34?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8A8B8C)](https://www.linkedin.com/in/burhanabdullah/)
 
 </div>
 
