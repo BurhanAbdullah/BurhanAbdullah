@@ -2,18 +2,18 @@
 
 <img src="assets/banner.svg" alt="Burhan Abdullah. Power systems, grid cybersecurity, energy AI and bioimaging." width="100%">
 
-<a href="https://burhanabdullah.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A51C30&center=true&vCenter=true&width=780&height=40&lines=Securing+the+power+grid+with+math+and+code;Building+AI+for+renewable+energy+systems;Teaching+models+to+see+cells+in+any+lab;Publishing+code+so+every+result+is+reproducible" alt="Typing animation of research themes"></a>
+<a href="https://burhanabdullah.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Sora&weight=600&size=22&duration=2800&pause=900&color=722F37&center=true&vCenter=true&width=780&height=44&lines=Securing+the+power+grid+with+math+and+code;Building+AI+for+renewable+energy+systems;Teaching+models+to+see+cells+in+any+lab;Publishing+code+so+every+result+is+reproducible" alt="Typing animation of research themes"></a>
 
 <br>
 
-[![Website](https://img.shields.io/badge/WEBSITE-A51C30?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=7D1626)](https://burhanabdullah.github.io/)
-[![Google Scholar](https://img.shields.io/badge/SCHOLAR-A51C30?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=7D1626)](https://scholar.google.com/citations?user=wIvwAasAAAAJ&hl=en)
-[![ORCID](https://img.shields.io/badge/ORCID-A51C30?style=for-the-badge&logo=orcid&logoColor=white&labelColor=7D1626)](https://orcid.org/0009-0008-8205-5721)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-A51C30?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=7D1626)](https://www.linkedin.com/in/burhanabdullah/)
+[![Website](https://img.shields.io/badge/WEBSITE-722F37?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=5B232B)](https://burhanabdullah.github.io/)
+[![Google Scholar](https://img.shields.io/badge/SCHOLAR-722F37?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=5B232B)](https://scholar.google.com/citations?user=wIvwAasAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-722F37?style=for-the-badge&logo=orcid&logoColor=white&labelColor=5B232B)](https://orcid.org/0009-0008-8205-5721)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-722F37?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5B232B)](https://www.linkedin.com/in/burhanabdullah/)
 
 <br>
 
-<img src="assets/about.svg" alt="I am a researcher working on four connected problems: keeping power grids stable, keeping them secure, making them smarter with machine learning, and teaching models to read biomedical images. I grew up in a village in Kashmir, and that shaped what I build. I want my work to reach people, so I care about systems that keep the lights on and tools that help scientists see more clearly. Every project here ships with code, data pointers and the steps to reproduce the numbers. If a result matters, you should be able to rerun it." width="100%">
+<img src="assets/about.svg" alt="I am a researcher working on four connected problems: keeping power grids stable, keeping them secure, making them smarter with machine learning, and teaching models to read biomedical images. My methods include grid-forming control, sequential anomaly detection for false-data injection, deep learning for PV forecasting, reinforcement learning for energy storage, and domain-robust nuclei segmentation. Every project here ships with code, data pointers and the steps to reproduce the numbers. If a result matters, you should be able to rerun it." width="100%">
 
 <br>
 
@@ -56,6 +56,6 @@ Every commit feeds the snake. Keep it hungry.
 
 Open to postdoc and research scientist roles and to collaborations on grid security, energy AI and bioimaging.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7D1626,100:E08A98&height=100&section=footer" alt="Footer wave" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B232B,100:C98A95&height=100&section=footer" alt="Footer wave" width="100%">
 
 </div>
